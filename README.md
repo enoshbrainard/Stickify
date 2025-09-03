@@ -29,8 +29,8 @@ No need to switch apps or lose your flow — simply jot down notes attached to t
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/<your-username>/sticify.git
-   cd sticify
+   git clone https://github.com/<your-username>/stickify.git
+   cd stickify
 ## 🔧 Build for Chrome
 
 Run the following command:
