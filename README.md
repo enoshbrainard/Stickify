@@ -1,12 +1,43 @@
-# React + Vite
+# Sticify (Chrome Extension)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Sticify** is a fun and lightweight Chrome Extension that lets you take **contextual notes** while browsing the web.  
+No need to switch apps or lose your flow — simply jot down notes attached to the page you’re on.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 📝 Create and manage notes directly in Chrome  
+- 📌 Notes stay connected to the current page  
+- 🎨 Clean React + Vite powered UI  
+- 💡 100% Open Source (MIT License)  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+---
+
+## 🔑 Extension Info
+- **Name**: Sticify  
+- **Version**: 1.0.0  
+- **Manifest Version**: 3  
+- **Description**: Take contextual sticky notes while browsing the web.  
+
+---
+
+## 🔧 Development Setup
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/<your-username>/sticify.git
+   cd sticify
+## 🔧 Build for Chrome
+
+Run the following command:
+
+```bash
+npm run build
+chrome://extensions/
+
+Want me to also give you a **short MIT License file (`LICENSE`)** so your repo is fully open-source ready?
+
