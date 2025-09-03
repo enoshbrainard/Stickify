@@ -1,4 +1,4 @@
-# Sticify (Chrome Extension)
+# Stickify (Chrome Extension)
 
 **Sticify** is a fun and lightweight Chrome Extension that lets you take **contextual notes** while browsing the web.  
 No need to switch apps or lose your flow — simply jot down notes attached to the page you’re on.  
@@ -39,5 +39,5 @@ Run the following command:
 npm run build
 chrome://extensions/
 
-Want me to also give you a **short MIT License file (`LICENSE`)** so your repo is fully open-source ready?
+
 
